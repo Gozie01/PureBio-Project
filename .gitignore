@@ -1,0 +1,24 @@
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+
+# Android / IntelliJ
+*.iml
+.gradle/
+.idea/
+local.properties
+
+# VS Code
+.vscode/
+
+# macOS / Windows
+Thumbs.db
+Desktop.ini
+
+# Keep Flutter app dependency lockfile, ignore temporary Office lock files
+~$*
